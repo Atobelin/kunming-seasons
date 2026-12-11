@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#faf9f2">
+<title>昆明四季资料 · 滇峰寻境</title>
+<style>
+:root{
+  color-scheme:light;
+  --ink:#1b352a;
+  --green:#214c3a;
+  --green-soft:#e6f0ea;
+  --muted:#55685d;
+  --paper:#faf9f2;
+  --glass:rgba(252,251,245,.93);
+  --card:#fffef9;
+  --line:#d2d6c8;
+  --line-strong:#98a695;
+  --accent:#a64b30;
+  --accent-soft:#f8ece7;
+  --ref:#6e674d;
+  --sans:-apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+  --serif:"Songti SC","STSong","Noto Serif CJK SC",serif;
+  font:16px/1.6 var(--sans);
+  color:var(--ink);
+  background:var(--paper);
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--paper);color:var(--ink)}
+button,summary,input,select,textarea{font:inherit}
+a{color:var(--green)}
+button{color:inherit;cursor:pointer;touch-action:manipulation;border:0;background:transparent}
+button,summary,a{-webkit-tap-highlight-color:transparent}
+button:focus-visible,summary:focus-visible,a:focus-visible{outline:2.5px solid var(--accent);outline-offset:2px}
+h1,h2,h3,p,ul,figure{margin:0}
+h1,h2,h3,.lake{font-family:var(--serif)}
+
+.place-meta{display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin-bottom:4px}
+.place-type{font-size:12px;letter-spacing:.06em;color:var(--muted);font-weight:600}
+.nature-pill{display:inline-flex;align-items:center;font-size:11px;font-weight:600;padding:1px 8px;border-radius:99px;line-height:1.5}
+.badge-nature{background:var(--green-soft);color:var(--green);border:1px solid #bfd1c6}
+.badge-market{background:var(--accent-soft);color:#8d3e26;border:1px solid #e1c0b4}
+
+.entry{border-top:1px solid var(--line);padding:12px 0 4px;font-size:15px}
+.entry.missing{background:#f7f5eb;border:1px dashed #c8c6b4;border-radius:9px;padding:12px 14px;margin-top:4px}
+.kind{display:inline-block;font-size:11.5px;font-weight:700;color:#8b4933;margin:0 0 3px;letter-spacing:.04em}
+.entry.missing .kind{color:#786f58}
+.entry h3{font-size:19.5px;line-height:1.35;margin-bottom:4px;color:var(--ink)}
+.entry.missing h3{font-size:17.5px}
+.entry .date{color:var(--muted);font-size:12.5px;margin:0 0 7px;font-variant-numeric:tabular-nums}
+.entry p:not([class]){margin:4px 0 7px;color:#273f35;line-height:1.65}
+.entry ul{padding-left:18px;margin:4px 0 4px;font-size:12.5px;color:var(--muted)}
+.entry li+li{margin-top:3px}
+summary{cursor:pointer;font-size:12.5px;font-weight:600;padding:5px 0;color:var(--green);list-style:none;display:inline-flex;align-items:center;gap:5px}
+summary::-webkit-details-marker{display:none}
+summary:before{content:"▸";font-size:10px;transition:transform .16s ease}
+details[open] summary:before{transform:rotate(90deg)}
+
+.listhead{max-width:800px;margin:auto;padding:22px 24px 14px;border-bottom:1px solid var(--line);display:flex;align-items:flex-end;justify-content:space-between;gap:12px}
+.brand{margin-bottom:4px;letter-spacing:.18em;font-size:11px;font-weight:700;color:var(--muted)}
+.listhead h1{font-size:clamp(26px,5vw,38px);line-height:1.18;letter-spacing:-.02em}
+.help{font-size:13px;color:var(--muted)}
+.listmain{max-width:800px;margin:auto;padding:8px 24px 48px}
+.linearPlace{margin:18px 0 32px;padding:18px 20px;background:var(--card);border:1px solid var(--line);border-radius:10px}
+.linearPlace h2{font-size:25px;margin-bottom:8px}
+.linearRecord{margin:11px 0 16px}
+.linearRecord>h3{font-size:13.5px;font-family:var(--sans);font-weight:700;color:var(--green);margin-bottom:3px}
+.linearRecord .entry{padding-top:8px}
+.linear-empty{border-top:1px dashed var(--line-strong);padding:10px 0 2px;font-size:13px;color:var(--muted)}
+.linear-empty strong{display:block;color:var(--ink);margin-bottom:2px}
+@media(max-width:760px){
+  .listhead{padding:15px 15px 11px;display:block}
+  .help{margin-top:3px}
+  .listmain{padding:8px 12px 32px}
+  .linearPlace{padding:14px 14px;margin:12px 0 20px}
+  .linearPlace h2{font-size:22px}
+}
+</style>
+</head>
+<body>
+<header class="listhead">
+  <div>
+    <p class="brand">滇峰寻境</p>
+    <h1>昆明四季资料</h1>
+  </div>
+  <p class="help">按地点顺序浏览</p>
+</header>
+<main class="listmain"><section class="linearPlace"><div class="place-meta"><span class="place-type">城市公园</span><span class="nature-pill badge-nature">自然物候</span></div><h2>翠湖公园</h2><article class="linearRecord"><h3>12月</h3><div class="entry"><p class="kind">公开记录</p><h3>翠湖—盘龙江冬游线</h3><p class="date">2026年12月10日</p><p>当年冬游指南将翠湖至盘龙江畔列为冬季赏花观鸥线路。</p><details><summary>出处</summary><ul><li>中国新闻网，2026年12月10日｜冬暖花开游云南 交通气象有保障</li></ul></details></div></article><article class="linearRecord"><h3>1月</h3><div class="entry"><p class="kind">公开记录</p><h3>小寒观鸥与虞美人</h3><p class="date">2026年1月5日</p><p>翠湖水面可见越冬红嘴鸥，园内虞美人同步开放。</p><details><summary>出处</summary><ul><li>中国新闻网，2026年1月5日｜“春城”昆明小寒节气阳光明媚</li></ul></details></div></article><article class="linearRecord"><h3>2月</h3><div class="entry"><p class="kind">常规时段</p><h3>红嘴鸥越冬期</h3><p class="date">冬季参考</p><p>2月属翠湖红嘴鸥常规越冬时段，具体鸟况视当年气候而定。</p><details><summary>出处</summary><ul><li>翠湖公园常规季节参考</li></ul></details></div></article><article class="linearRecord"><h3>3月</h3><div class="entry"><p class="kind">常规时段</p><h3>越冬季尾声</h3><p class="date">冬末参考</p><p>3月接近红嘴鸥北迁尾声，暂无当月具体某日鸟况记录。</p><details><summary>出处</summary><ul><li>翠湖公园常规季节参考</li></ul></details></div></article><article class="linearRecord"><h3>6月</h3><div class="entry"><p class="kind">常规时段</p><h3>初夏赏荷期</h3><p class="date">初夏参考</p><p>南湖塘、东湖塘、内湖塘均栽有荷花，6月属常规赏荷期，暂缺当日花况。</p><details><summary>出处</summary><ul><li>翠湖公园常规季节参考</li></ul></details></div></article><article class="linearRecord"><h3>7月</h3><div class="entry"><p class="kind">活动记录</p><h3>翠湖荷花文化旅游季</h3><p class="date">2025年7月11日</p><p>活动计划7月12日于中心区八角亭开幕，含赏荷、民乐花灯与非遗手作。</p><details><summary>出处</summary><ul><li>昆明日报，2025年7月11日｜翠湖荷花文化旅游季12日开幕</li></ul></details></div></article><article class="linearRecord"><h3>8月</h3><div class="entry"><p class="kind">活动参考</p><h3>荷花展预定会期</h3><p class="date">2025年夏</p><p>7月公布的荷花季预定延续至8月24日，暂缺8月当日花况。</p><details><summary>出处</summary><ul><li>昆明日报，2025年7月11日｜翠湖荷花文化旅游季12日开幕</li></ul></details></div></article><article class="linearRecord"><h3>11月</h3><div class="entry"><p class="kind">公开记录</p><h3>赏杏观鸥季</h3><p class="date">2025年11月15日</p><p>翠湖举行赏杏观鸥季发布，联动文林街银杏观赏与街区市集。</p><details><summary>出处</summary><ul><li>中国新闻网，2025年11月16日｜“春城”昆明进入赏杏观鸥季</li></ul></details></div></article><div class="linear-empty"><strong>暂无当月核验记录</strong>4、5、9、10月暂未收录核验资料（不代表当月无景）。</div></section><section class="linearPlace"><div class="place-meta"><span class="place-type">赏花街区</span><span class="nature-pill badge-nature">自然物候</span></div><h2>教场中路</h2><article class="linearRecord"><h3>4月</h3><div class="entry"><p class="kind">公开记录</p><h3>蓝花楹初放</h3><p class="date">2026年4月21日</p><p>教场中路蓝花楹初放，淡紫色钟形花朵沿街绽放。</p><details><summary>出处</summary><ul><li>云南日报·云新闻，2026年4月21日｜昆明市教场中路蓝花楹开了！</li></ul></details></div></article><article class="linearRecord"><h3>5月</h3><div class="entry"><p class="kind">公开记录</p><h3>蓝花楹文化旅游季</h3><p class="date">2025年5月</p><p>教场中路设主会场，赏花之外同步举办拓染方巾与夜间市集。</p><details><summary>出处</summary><ul><li>五华区融媒体中心，2025年6月3日｜“一起变”探寻消费新场景丨紫色，漫春城</li></ul></details></div></article><div class="linear-empty"><strong>暂无当月核验记录</strong>1、2、3、6、7、8、9、10、11、12月暂未收录核验资料（不代表当月无景）。</div></section><section class="linearPlace"><div class="place-meta"><span class="place-type">花卉市场</span><span class="nature-pill badge-market">商业供货</span></div><h2>斗南花卉市场</h2><article class="linearRecord"><h3>12月</h3><div class="entry"><p class="kind">实地核验</p><h3>花市选花与花期提示</h3><p class="date">2026年12月</p><p>楼层导览以分区为主，了解品种与产地可直接询问摊主。市场四季有花，不代表昆明户外正值该花期。</p><details><summary>出处</summary><ul><li>斗南花卉市场实地核验，2026年12月</li></ul></details></div></article><article class="linearRecord"><h3>9月</h3><div class="entry"><p class="kind">公开记录</p><h3>中秋节令花材上市</h3><p class="date">2026年9月23日</p><p>中秋前夕，五代果、千层金、灯笼果等秋日花材集中上市。</p><details><summary>出处</summary><ul><li>中国新闻网，2026年9月24日｜“亚洲花都”秋意正浓 金黄花材走俏中秋</li></ul></details></div></article><article class="linearRecord"><h3>10月</h3><div class="entry"><p class="kind">公开记录</p><h3>日间零售与夜间交易</h3><p class="date">2026年10月3日、17日</p><p>白天以游人零售挑花为主；晚间八点半后花商进场批发打包。</p><details><summary>出处</summary><ul><li>中国新闻网，2026年10月18日｜夜访交易量连续27年位居中国第一的昆明斗南花市</li><li>中国新闻网，2026年10月3日｜昆明斗南花市假期热度高</li></ul></details></div></article><div class="linear-empty"><strong>暂无当月核验记录</strong>1、2、3、4、5、6、7、8、11月暂未收录核验资料（不代表当月无景）。</div></section><section class="linearPlace"><div class="place-meta"><span class="place-type">湿地公园</span><span class="nature-pill badge-nature">自然物候</span></div><h2>捞渔河湿地公园</h2><article class="linearRecord"><h3>12月</h3><div class="entry"><p class="kind">实地核验</p><h3>科普长廊与观鸥路线</h3><p class="date">2026年12月</p><p>入口科普长廊设有夜鹭、海菜花等生态展板；林内部分观鸥岔口指引较少，进园可先确认方向。</p><details><summary>出处</summary><ul><li>捞渔河湿地公园实地核验，2026年12月</li></ul></details></div></article><article class="linearRecord"><h3>2月</h3><div class="entry"><p class="kind">公开记录</p><h3>滇池畔郁金香花展</h3><p class="date">2023年2月22日</p><p>园内23个品种郁金香进入盛花期，临滇池成片绽放。</p><details><summary>出处</summary><ul><li>中国新闻网，2023年2月22日｜云南昆明：滇池湖畔百万株郁金香盛放</li></ul></details></div></article><article class="linearRecord"><h3>4月</h3><div class="entry"><p class="kind">公开记录</p><h3>清明水杉林与观鸟塔</h3><p class="date">2025年4月6日</p><p>水杉抽发新绿，林间观鸟塔当时处于建设阶段，出行前建议确认开放情况。</p><details><summary>出处</summary><ul><li>中国新闻网，2025年4月6日｜刘家琨以生态建筑诠释滇池保护理念</li></ul></details></div></article><div class="linear-empty"><strong>暂无当月核验记录</strong>1、3、5、6、7、8、9、10、11月暂未收录核验资料（不代表当月无景）。</div></section></main>
+</body>
+</html>
